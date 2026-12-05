@@ -13,9 +13,6 @@ cover: /img/index-banner.jpg
 top_img: /img/index-banner.jpg
 ---
 
-> Pikachu 的 XSS 模块一共 10 关，目前已经打通 7 关。这一篇把已经打过的关卡整理成一份完整报告：前 3 关是三种经典类型（反射 / 存储 / DOM），后 4 关是过滤绕过和输出位置的变形。
->
-> 每关统一按「正常状态 → payload → 成功判据 → 成因」四步写。分析从简，证据为主。
 
 ### 目录
 
