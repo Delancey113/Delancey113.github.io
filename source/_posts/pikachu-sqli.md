@@ -14,10 +14,6 @@ cover: /img/index-banner.jpg
 top_img: /img/index-banner.jpg
 ---
 
-> Pikachu 的 SQL 注入模块一共 10 关，目前已经打通 4 关。这一篇整理数字型、字符型、搜索型、xx 型四关。
->
-> 这四关的 payload 长得都很像，但拼出来的 SQL 结构各不相同——**注入的第一步不是背 payload，而是读拼接语句**。先看清变量被引号怎么包，才知道要不要闭合、闭合什么。
-
 ### 目录
 
 - [一、数字型：where id=$id](#一、数字型：where-id-id)
