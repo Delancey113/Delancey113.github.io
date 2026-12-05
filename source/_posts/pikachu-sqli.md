@@ -1,5 +1,5 @@
 ---
-title: 'Pikachu 靶场实战：SQL 注入四关通关报告'
+title: 'Pikachu 靶场实战：SQL 注入通关报告'
 date: 2026-12-06 00:20:00
 updated: 2026-12-06 00:20:00
 categories:
