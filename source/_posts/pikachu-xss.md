@@ -1,5 +1,5 @@
 ---
-title: 'Pikachu 靶场实战：XSS 七关通关报告'
+title: 'Pikachu 靶场实战：XSS 通关报告'
 date: 2026-12-06 00:15:00
 updated: 2026-12-06 00:15:00
 categories:
