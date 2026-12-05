@@ -11,8 +11,8 @@ tags:
   - 目录遍历
   - 文件下载
   - URL重定向
-cover: /img/index-banner.jpg
-top_img: /img/index-banner.jpg
+cover: /img/cover-ripples.jpg
+top_img: /img/cover-ripples.jpg
 ---
 
 这一篇记录 Pikachu 靶场里四个"看起来不攻击、其实就是攻击"的模块：敏感信息泄露、目录遍历、不安全的文件下载、URL 重定向。它们没有一个花哨的 payload，共同点都是——**程序太信任浏览器传过来的值了**。

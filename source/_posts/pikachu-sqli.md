@@ -10,8 +10,8 @@ tags:
   - Web安全
   - PHP
 description: 记录 Pikachu 增强版 SQL 注入模块已打通的四关：数字型、字符型、搜索型、xx 型。四关拼出四种 SQL 结构，闭合方式各不相同，最后统一归因到参数化查询。
-cover: /img/index-banner.jpg
-top_img: /img/index-banner.jpg
+cover: /img/cover-ripples.jpg
+top_img: /img/cover-ripples.jpg
 ---
 
 ### 目录

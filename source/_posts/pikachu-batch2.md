@@ -11,8 +11,8 @@ tags:
   - CSRF
   - 文件包含
   - 文件上传
-cover: /img/index-banner.jpg
-top_img: /img/index-banner.jpg
+cover: /img/cover-ripples.jpg
+top_img: /img/cover-ripples.jpg
 ---
 
 这一篇记录 Pikachu 的四个模块：越权、CSRF、文件包含、不安全的文件上传。四关的共同点是——**服务端相信了客户端传来的身份、参数或文件**，没有做该做的校验。

@@ -9,8 +9,8 @@ tags:
   - 皮卡丘靶场
   - Web安全
 description: 记录 Pikachu 增强版 XSS 模块已打通的七关：反射型 GET、存储型、DOM 型、盲打、过滤、href 输出、js 输出。每关给出 payload、成功判据与成因，最后统一归因到输出上下文。
-cover: /img/index-banner.jpg
-top_img: /img/index-banner.jpg
+cover: /img/cover-ripples.jpg
+top_img: /img/cover-ripples.jpg
 ---
 
 

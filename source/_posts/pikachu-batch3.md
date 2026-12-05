@@ -10,8 +10,8 @@ tags:
   - RCE
   - 反序列化
   - XXE
-cover: /img/index-banner.jpg
-top_img: /img/index-banner.jpg
+cover: /img/cover-ripples.jpg
+top_img: /img/cover-ripples.jpg
 ---
 
 最后一篇记录 Pikachu 的三个模块：远程命令执行、反序列化、XXE。三关的共同点是——**用户输入被当成"代码"或"指令"执行了**，而不只是当成普通数据。

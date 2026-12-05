@@ -11,8 +11,8 @@ tags:
   - 远程控制
   - 权限
 description: 用一个 35 字节的一句话木马拿到 www-data 的命令执行权，并解释为什么 cat /etc/shadow 会被拒绝、这条权限线画在哪里。
-cover: /img/index-banner.jpg
-top_img: /img/index-banner.jpg
+cover: /img/cover-ripples.jpg
+top_img: /img/cover-ripples.jpg
 ---
 > **往网站目录扔一行 PHP**。
 >

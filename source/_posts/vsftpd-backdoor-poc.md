@@ -11,8 +11,8 @@ tags:
   - Python
   - Metasploitable
 description: 复现 vsftpd 2.3.4 源码投毒后门，手工触发后写成 Python PoC，并回到源码分析成因与修复方案。
-cover: /img/index-banner.jpg
-top_img: /img/index-banner.jpg
+cover: /img/cover-ripples.jpg
+top_img: /img/cover-ripples.jpg
 ---
 
 

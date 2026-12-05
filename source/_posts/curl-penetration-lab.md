@@ -10,8 +10,8 @@ tags:
   - 渗透测试
   - Metasploitable
 description: 以 curl 为主线，走完环境确认、HTTP 报文分析、请求改造、资产发现、服务识别、Web 探测与会话分析的完整流程。
-cover: /img/index-banner.jpg
-top_img: /img/index-banner.jpg
+cover: /img/cover-ripples.jpg
+top_img: /img/cover-ripples.jpg
 ---
 
 > 课程作业记录：以 curl 为主线，走完"环境确认 → HTTP 报文分析 → 请求改造 → 资产发现 → 服务识别 → Web 探测 → 会话分析"的完整流程。

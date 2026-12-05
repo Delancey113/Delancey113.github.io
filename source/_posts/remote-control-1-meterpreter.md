@@ -11,8 +11,8 @@ tags:
   - 免杀
   - 沙箱分析
 description: 在 Kali 上生成 Meterpreter 被控端并在 Windows 上控住，再把样本送进微步云沙箱，看 11/28 引擎如何直接点名 Meterpreter。
-cover: /img/index-banner.jpg
-top_img: /img/index-banner.jpg
+cover: /img/cover-ripples.jpg
+top_img: /img/cover-ripples.jpg
 ---
 > 复现在 Kali 上生成一个被控端，在 Windows 上跑起来，然后从 Kali 那边把它控住。
 >

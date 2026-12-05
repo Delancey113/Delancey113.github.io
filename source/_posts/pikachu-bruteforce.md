@@ -11,8 +11,8 @@ tags:
   - PHP
   - 验证码绕过
 description: 在本机搭起 Pikachu 靶场，连打暴力破解三关，从无防护到"有验证码但答案白送"，最后回到源码写成因与修复。
-cover: /img/index-banner.jpg
-top_img: /img/index-banner.jpg
+cover: /img/cover-ripples.jpg
+top_img: /img/cover-ripples.jpg
 ---
 
 
