@@ -38,7 +38,7 @@ ip a
 
 `eth0` 拿到 `inet 192.168.23.128/24`，`scope global dynamic` 说明是 DHCP 分配的，**重启后可能变**。所以每次实验前都要重新查一次地址。
 
-`/24` 的意思是前 24 位固定，最后一位可变 —— 相当于一条街道 `192.168.23.0/24`，能住 254 户。
+`/24` 的意思是前 24 位固定，最后一位可变 。
 
 ### 1.2 路由
 
@@ -53,7 +53,7 @@ default via 192.168.23.2 dev eth0 proto dhcp src 192.168.23.128 metric 100
 192.168.23.0/24 dev eth0 proto kernel scope link src 192.168.23.128 metric 100
 ```
 
-- **`default via`**：凡不在这条街上的目标，一律交给 `.2`（NAT 网关）绕出去
+- **`default via`**：所有不在路由表里的目标流量，一律交给 `.2`（NAT 网关）绕出去
 - **`scope link`**：这条街上的地址直接从 `eth0` 送过去，**不需要经过网关**
 
 
@@ -109,7 +109,7 @@ curl http://httpbin.org/get
     "Host": "httpbin.org",
     "User-Agent": "curl/8.20.0"
   },
-  "origin": "111.55.***.***",
+  "origin": "***.***.***.***",
   "url": "http://httpbin.org/get"
 }
 ```
@@ -201,7 +201,7 @@ curl -H "User-Agent: Mozilla/5.0 ... Chrome/141.0.0.0 Safari/537.36" \
 curl -v https://httpbin.org/get
 ```
 
-完整输出如下（`origin` 已打码，其他原样）：
+完整输出如下：
 
 ```console
 $ curl -v https://httpbin.org/get
@@ -617,7 +617,7 @@ Location: login.php
 Content-Length: 0
 ```
 
-**`Expires: 1981`** 不是服务器疯了，是 PHP `session_start()` 的经典行为 —— 发一个早就过期的日期强制不缓存。加上 `post-check=0, pre-check=0` 这种非标准字段，**不用看 `X-Powered-By` 也能断定后端是 PHP**。这就是指纹识别：不靠猜，靠特征组合。
+**`Expires: 1981`** 不是服务器疯了，是 PHP `session_start()` 的经典行为 —— 发一个早就过期的日期强制不缓存。加上 `post-check=0, pre-check=0` 这种非标准字段，**不用看 `X-Powered-By` 也能断定后端是 PHP**。这是指纹识别。
 
 **`Location: login.php`** 是相对路径，相对于当前目录 `/dvwa/`，实际是 `/dvwa/login.php`。写脚本解析跳转时必须处理相对路径。
 
